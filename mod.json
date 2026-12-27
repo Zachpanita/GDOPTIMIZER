@@ -3,8 +3,8 @@
   "gd": {
     "win": "2.2091"
   },
-  "id": "zachbtw.gd-optimizer",
-  "name": "GD Optimizer",
+  "id": "zachbtw.optibtw",
+  "name": "OptiBTW",
   "version": "v3.0.0",
   "developer": "Zachbtw",
   "description": "Optimización modular de rendimiento sin cambiar la calidad gráfica.",

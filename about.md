@@ -1,4 +1,4 @@
-# GD Optimizer
+# OptiBTW
 
 By **Zachbtw**.
 

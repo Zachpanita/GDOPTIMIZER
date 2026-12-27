@@ -25,6 +25,6 @@ Está diseñado para no dar ventaja, pero pregunta antes de mandar un récord.
   https://demonlist.org/guidelines
 
 ## Mensaje para el staff
-> Hice un mod de optimización (GD Optimizer v3.0.0). No modifica físicas, inputs,
+> Hice un mod de optimización (OptiBTW v3.0.0). No modifica físicas, inputs,
 > hitboxes, velocidad ni gráficos, y no limita FPS durante un intento. El código
 > está en: <enlace de tu repositorio>. ¿Está permitido para récords?
