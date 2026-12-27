@@ -1,0 +1,166 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "zachbtw.gd-optimizer",
+  "name": "GD Optimizer",
+  "version": "v3.0.0",
+  "developer": "Zachbtw",
+  "description": "Optimización modular de rendimiento sin cambiar la calidad gráfica.",
+  "tags": [
+    "performance",
+    "utility"
+  ],
+  "settings": {
+    "title-fps": {
+      "type": "title",
+      "name": "Límite de FPS (nunca durante un intento)"
+    },
+    "fps-limiter-enabled": {
+      "type": "bool",
+      "name": "Activar módulo de límite de FPS",
+      "description": "Interruptor general. Nunca actúa mientras juegas un nivel.",
+      "default": true
+    },
+    "pause-limit-enabled": {
+      "type": "bool",
+      "name": "Limitar FPS en pausa",
+      "default": true
+    },
+    "pause-fps": {
+      "type": "int",
+      "name": "FPS en pausa",
+      "default": 30,
+      "min": 30,
+      "max": 240
+    },
+    "menu-limit-enabled": {
+      "type": "bool",
+      "name": "Limitar FPS en menús",
+      "description": "Menús, garaje, buscador... Nunca en la pantalla de carga.",
+      "default": true
+    },
+    "menu-fps": {
+      "type": "int",
+      "name": "FPS en menús",
+      "default": 60,
+      "min": 15,
+      "max": 240
+    },
+    "bg-limit-enabled": {
+      "type": "bool",
+      "name": "Limitar FPS sin foco",
+      "description": "Cuando la ventana no está en primer plano o está minimizada.",
+      "default": true
+    },
+    "bg-fps": {
+      "type": "int",
+      "name": "FPS sin foco",
+      "default": 15,
+      "min": 1,
+      "max": 240
+    },
+    "idle-limit-enabled": {
+      "type": "bool",
+      "name": "Ahorro por inactividad",
+      "description": "En menús, baja los FPS si no usas teclado ni ratón.",
+      "default": true
+    },
+    "idle-seconds": {
+      "type": "int",
+      "name": "Segundos de inactividad",
+      "default": 60,
+      "min": 10,
+      "max": 600
+    },
+    "idle-fps": {
+      "type": "int",
+      "name": "FPS en inactividad",
+      "default": 20,
+      "min": 5,
+      "max": 60
+    },
+    "title-system": {
+      "type": "title",
+      "name": "Sistema (Windows)"
+    },
+    "timer-resolution": {
+      "type": "bool",
+      "name": "Temporizador de 1 ms",
+      "description": "Pide a Windows un temporizador más preciso.",
+      "default": false
+    },
+    "high-priority": {
+      "type": "bool",
+      "name": "Prioridad alta del proceso",
+      "description": "Prioridad \"por encima de lo normal\".",
+      "default": false
+    },
+    "title-memory": {
+      "type": "title",
+      "name": "Memoria"
+    },
+    "trim-textures": {
+      "type": "bool",
+      "name": "Liberar texturas sin uso al salir del nivel (experimental)",
+      "description": "Libera solo texturas que nadie referencia. Desactivado por defecto.",
+      "default": false
+    },
+    "title-profiler": {
+      "type": "title",
+      "name": "Profiler (solo mide, no cambia nada)"
+    },
+    "profiler-enabled": {
+      "type": "bool",
+      "name": "Activar profiler de render",
+      "description": "Escribe en el log de Geode: FPS, batches y quads por frame, tiempo de frame y peor frame.",
+      "default": false
+    },
+    "profiler-interval": {
+      "type": "int",
+      "name": "Intervalo del informe (s)",
+      "default": 2,
+      "min": 1,
+      "max": 30
+    },
+    "title-report": {
+      "type": "title",
+      "name": "Informe de tirones"
+    },
+    "report-enabled": {
+      "type": "bool",
+      "name": "Medir tirones en los niveles",
+      "description": "Solo mide. El resultado aparece al salir del nivel.",
+      "default": false
+    },
+    "report-threshold": {
+      "type": "int",
+      "name": "Umbral de tirón (ms)",
+      "default": 25,
+      "min": 5,
+      "max": 200
+    },
+    "report-notification": {
+      "type": "bool",
+      "name": "Mostrar aviso al salir del nivel",
+      "default": true
+    },
+    "menu-stats": {
+      "type": "bool",
+      "name": "FPS y memoria en menús",
+      "description": "Nunca se muestra en niveles ni en el editor.",
+      "default": false
+    },
+    "title-gpu": {
+      "type": "title",
+      "name": "Diagnóstico de GPU (solo lee)"
+    },
+    "gpu-probe-enabled": {
+      "type": "bool",
+      "name": "Informar de las capacidades de la GPU en el log",
+      "description": "Escribe en el log la versión de OpenGL y si hay compute shaders, draw indirect e instancing. No crea recursos ni cambia el render.",
+      "default": false
+    }
+  }
+}
